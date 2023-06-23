@@ -1,0 +1,2 @@
+In deze wiki zijn mijn ontwerpen, visuele hiërarchie en viewport te zien. 
+Ik heb 6 verschillende ontwerpen gemaakt, hier heb ik feedback voor gevraagd. Aan de hand van deze feedback ben ik begonnen met het maken van de zero states. 
