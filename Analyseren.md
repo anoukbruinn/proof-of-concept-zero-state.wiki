@@ -2,7 +2,8 @@
 
 Om te beginnen heb ik 1 zero state gemaakt. Hier heb ik bij geschreven wie de gebruiker is en wat de gebruiker kan doen.
 
-<img width="764" alt="Scherm­afbeelding 2023-06-23 om 13 22 32" src="https://github.com/anoukbruinn/proof-of-concept-zero-state/assets/112856687/e653d797-a7b9-46f7-9e20-e00cfcc7622c">
+<img width="650" alt="Scherm­afbeelding 2023-08-08 om 12 26 40" src="https://github.com/anoukbruinn/proof-of-concept-zero-state/assets/112856687/8edfdacb-0c65-4219-a209-34b49ce61060">
+
 
 ## Visuele hiërarchie
 
@@ -12,4 +13,5 @@ Hierna heb ik de visuele hiërarchie gemaakt. Wat hier wordt weergeven is:
 * Belangrijke details
 * Musts
 
-<img width="764" alt="Scherm­afbeelding 2023-06-23 om 13 24 12" src="https://github.com/anoukbruinn/proof-of-concept-zero-state/assets/112856687/ad191e8d-31cc-4cce-a64a-16dcbce148b2">
+<img width="650" alt="Scherm­afbeelding 2023-08-08 om 12 26 54" src="https://github.com/anoukbruinn/proof-of-concept-zero-state/assets/112856687/bdb5d263-c96c-4d76-aa55-5c56f4031e8f">
+
