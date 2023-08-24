@@ -23,7 +23,22 @@ en de section voor de informatie
 
 ```html
 
-
+<section class="campspace_widget__info">
+              <img
+                class="campspace_widget__info_logo" src="https://www.duurzaam-ondernemen.nl/wordpress/wp-content/uploads/2021/08/campspace.png" alt="campspace logo"
+              />
+              <span class="campspace_widget__info_title"
+                > ⚡️ Book Right away!
+                </span
+              >
+             
+                <a
+                  href="https://campspace.com/en/s/terug-naar-de-basis-natuurkampeerterrein-in-dranouter-heuvelland_5038?pitchTypeId=2846&"
+                >
+                  <div class="campspace_widget__info_button">Book now</div>
+                </a>
+              </div>
+            </section>
 
 ```
 
