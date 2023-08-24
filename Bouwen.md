@@ -42,3 +42,25 @@ en de section voor de informatie
 
 ```
 
+Met een display: grid heb ik de sections en plek gegeven en een bepaalde hoogte en lengte. 
+
+```css
+
+.campspace_widget {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  grid-template-rows: 1fr;
+  grid-column-gap: 120px;
+  grid-row-gap: 0px;
+
+  width: 900px;
+  height: 375px;
+  background-color: white;
+
+  border-radius: 25px;
+
+  position: absolute;
+  left: 28%;
+  top: 28%;
+}
+```
